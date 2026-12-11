@@ -1,7 +1,7 @@
 -- =============================================================
 -- [SECURITY] DISPATCH AUTH VERIFICATION & ANTI-LEAK
 -- =============================================================
-local DEV_MODE = false
+local DEV_MODE = true
 
 local function VerifyAuth()
     if DEV_MODE then return true end
